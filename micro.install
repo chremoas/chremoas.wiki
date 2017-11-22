@@ -1,0 +1,27 @@
+root@ubuntu-512mb-nyc2-01:~# go get -t -v github.com/micro/micro
+github.com/gorilla/mux (download)
+github.com/micro/go-api (download)
+github.com/gorilla/handlers (download)
+github.com/serenize/snaker (download)
+github.com/gorilla/mux
+github.com/micro/go-api
+github.com/micro/go-api/router
+github.com/micro/micro/api/proto
+github.com/micro/micro/internal/handler/proto
+github.com/micro/micro/internal/helper
+github.com/micro/micro/internal/handler
+github.com/gorilla/handlers
+github.com/micro/micro/internal/server
+github.com/micro/micro/internal/stats
+github.com/micro/micro/api
+github.com/micro/go-bot/proto
+github.com/serenize/snaker
+github.com/micro/micro/internal/command/cli
+github.com/micro/micro/internal/command/bot
+github.com/micro/micro/bot
+github.com/micro/micro/car
+github.com/micro/micro/cli
+github.com/micro/micro/internal/template
+github.com/micro/micro/new
+github.com/micro/micro/web
+github.com/micro/micro

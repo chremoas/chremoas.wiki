@@ -1,0 +1,27 @@
+root@ubuntu-512mb-nyc2-01:~# go get -t -v github.com/abaeve/auth-web
+github.com/abaeve/auth-web (download)
+github.com/antihax/goesi (download)
+github.com/guregu/null (download)
+Fetching https://golang.org/x/oauth2?go-get=1
+Parsing meta tags from https://golang.org/x/oauth2?go-get=1 (status code 200)
+get "golang.org/x/oauth2": found meta tag main.metaImport{Prefix:"golang.org/x/oauth2", VCS:"git", RepoRoot:"https://go.googlesource.com/oauth2"} at https://golang.org/x/oauth2?go-get=1
+golang.org/x/oauth2 (download)
+github.com/astaxie/beego (download)
+github.com/elazarl/go-bindata-assetfs (download)
+github.com/gregjones/httpcache (download)
+github.com/micro/go-web (download)
+github.com/guregu/null
+golang.org/x/oauth2/internal
+golang.org/x/oauth2
+github.com/antihax/goesi/eveapi
+github.com/antihax/goesi/v1
+github.com/antihax/goesi/v2
+github.com/antihax/goesi/v3
+github.com/antihax/goesi/v4
+github.com/antihax/goesi
+github.com/astaxie/beego/utils
+github.com/astaxie/beego/session
+github.com/elazarl/go-bindata-assetfs
+github.com/gregjones/httpcache
+github.com/micro/go-web
+github.com/abaeve/auth-web

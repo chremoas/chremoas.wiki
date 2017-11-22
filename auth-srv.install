@@ -1,0 +1,87 @@
+root@ubuntu-512mb-nyc2-01:~# go get -t -v github.com/abaeve/auth-srv
+github.com/abaeve/auth-srv (download)
+github.com/golang/protobuf (download)
+github.com/micro/go-micro (download)
+github.com/hashicorp/consul (download)
+github.com/mitchellh/hashstructure (download)
+Fetching https://golang.org/x/net/context?go-get=1
+Parsing meta tags from https://golang.org/x/net/context?go-get=1 (status code 200)
+get "golang.org/x/net/context": found meta tag main.metaImport{Prefix:"golang.org/x/net", VCS:"git", RepoRoot:"https://go.googlesource.com/net"} at https://golang.org/x/net/context?go-get=1
+get "golang.org/x/net/context": verifying non-authoritative meta tag
+Fetching https://golang.org/x/net?go-get=1
+Parsing meta tags from https://golang.org/x/net?go-get=1 (status code 200)
+golang.org/x/net (download)
+github.com/micro/misc (download)
+github.com/pborman/uuid (download)
+github.com/jinzhu/gorm (download)
+github.com/jinzhu/inflection (download)
+github.com/jmoiron/sqlx (download)
+github.com/abaeve/services-common (download)
+github.com/micro/cli (download)
+github.com/micro/mdns (download)
+github.com/miekg/dns (download)
+github.com/prometheus/common (download)
+github.com/Sirupsen/logrus (download)
+Fetching https://gopkg.in/yaml.v2?go-get=1
+Parsing meta tags from https://gopkg.in/yaml.v2?go-get=1 (status code 200)
+get "gopkg.in/yaml.v2": found meta tag main.metaImport{Prefix:"gopkg.in/yaml.v2", VCS:"git", RepoRoot:"https://gopkg.in/yaml.v2"} at https://gopkg.in/yaml.v2?go-get=1
+gopkg.in/yaml.v2 (download)
+github.com/go-sql-driver/mysql (download)
+github.com/abaeve/auth-srv/model
+github.com/golang/protobuf/proto
+github.com/micro/go-micro/broker/codec
+github.com/micro/go-micro/broker/codec/json
+github.com/micro/go-micro/errors
+github.com/hashicorp/consul/vendor/github.com/hashicorp/go-cleanhttp
+github.com/hashicorp/consul/vendor/github.com/hashicorp/go-rootcerts
+github.com/hashicorp/consul/vendor/github.com/hashicorp/serf/coordinate
+github.com/hashicorp/consul/api
+github.com/hashicorp/consul/watch
+github.com/mitchellh/hashstructure
+golang.org/x/net/context
+github.com/micro/go-micro/registry
+github.com/micro/misc/lib/addr
+github.com/micro/misc/lib/net
+github.com/micro/misc/lib/tls
+github.com/pborman/uuid
+github.com/micro/go-micro/broker
+github.com/micro/go-micro/codec
+github.com/micro/go-micro/codec/jsonrpc
+github.com/micro/go-micro/codec/protorpc
+github.com/micro/go-micro/metadata
+github.com/micro/go-micro/selector
+github.com/micro/go-micro/transport/codec
+github.com/micro/go-micro/transport
+github.com/micro/go-micro/client
+github.com/micro/go-micro/server/debug/proto
+github.com/micro/go-micro/server/debug
+github.com/micro/go-micro/server
+github.com/abaeve/auth-srv/proto
+github.com/abaeve/auth-srv/util
+github.com/jinzhu/inflection
+github.com/jinzhu/gorm
+github.com/jmoiron/sqlx/reflectx
+github.com/jmoiron/sqlx
+github.com/abaeve/auth-srv/repository
+github.com/abaeve/auth-srv/handler
+github.com/micro/cli
+github.com/micro/go-micro/broker/http
+github.com/micro/go-micro/registry/consul
+github.com/miekg/dns
+golang.org/x/net/bpf
+golang.org/x/net/internal/iana
+golang.org/x/net/internal/netreflect
+golang.org/x/net/ipv4
+golang.org/x/net/ipv6
+github.com/micro/mdns
+github.com/micro/go-micro/registry/mdns
+github.com/micro/go-micro/selector/cache
+github.com/micro/go-micro/transport/http
+github.com/micro/go-micro/cmd
+github.com/micro/go-micro
+github.com/Sirupsen/logrus
+github.com/prometheus/common/log
+gopkg.in/yaml.v2
+github.com/abaeve/services-common/config
+github.com/go-sql-driver/mysql
+github.com/abaeve/auth-srv

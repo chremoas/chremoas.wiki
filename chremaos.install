@@ -1,0 +1,18 @@
+root@ubuntu-512mb-nyc2-01:~# go get -t -v github.com/abaeve/chremoas
+github.com/micro/go-bot (download)
+github.com/micro/hipchat (download)
+github.com/nlopes/slack (download)
+github.com/micro/micro (download)
+github.com/micro/go-plugins (download)
+github.com/micro/go-bot/command
+github.com/micro/go-bot/input
+github.com/micro/hipchat/xmpp
+github.com/micro/hipchat
+github.com/micro/go-bot/input/hipchat
+golang.org/x/net/websocket
+github.com/nlopes/slack
+github.com/micro/go-bot/input/slack
+github.com/micro/micro/plugin
+github.com/abaeve/chremoas/bot
+github.com/micro/go-plugins/micro/bot/input/discord
+github.com/abaeve/chremoas

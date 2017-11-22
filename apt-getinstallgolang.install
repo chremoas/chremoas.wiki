@@ -1,0 +1,22 @@
+root@ubuntu-512mb-nyc2-01:~# apt-get install golang-go
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+The following additional packages will be installed:
+  binutils build-essential cpp cpp-5 dpkg-dev fakeroot g++ g++-5 gcc gcc-5 golang-1.8-go golang-1.8-race-detector-runtime golang-1.8-src
+  golang-race-detector-runtime golang-src libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan2 libatomic1 libc-dev-bin libc6-dev
+  libcc1-0 libcilkrts5 libdpkg-perl libfakeroot libfile-fcntllock-perl libgcc-5-dev libgomp1 libisl15 libitm1 liblsan0 libmpc3 libmpx0 libquadmath0
+  libstdc++-5-dev libtsan0 libubsan0 linux-libc-dev make manpages-dev pkg-config
+Suggested packages:
+  binutils-doc cpp-doc gcc-5-locales debian-keyring g++-multilib g++-5-multilib gcc-5-doc libstdc++6-5-dbg gcc-multilib autoconf automake libtool flex bison
+  gdb gcc-doc gcc-5-multilib libgcc1-dbg libgomp1-dbg libitm1-dbg libatomic1-dbg libasan2-dbg liblsan0-dbg libtsan0-dbg libubsan0-dbg libcilkrts5-dbg
+  libmpx0-dbg libquadmath0-dbg bzr mercurial subversion glibc-doc libstdc++-5-doc make-doc
+The following NEW packages will be installed:
+  binutils build-essential cpp cpp-5 dpkg-dev fakeroot g++ g++-5 gcc gcc-5 golang-1.8-go golang-1.8-race-detector-runtime golang-1.8-src golang-go
+  golang-race-detector-runtime golang-src libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan2 libatomic1 libc-dev-bin libc6-dev
+  libcc1-0 libcilkrts5 libdpkg-perl libfakeroot libfile-fcntllock-perl libgcc-5-dev libgomp1 libisl15 libitm1 liblsan0 libmpc3 libmpx0 libquadmath0
+  libstdc++-5-dev libtsan0 libubsan0 linux-libc-dev make manpages-dev pkg-config
+0 upgraded, 43 newly installed, 0 to remove and 14 not upgraded.
+Need to get 69.3 MB of archives.
+After this operation, 312 MB of additional disk space will be used.
+Do you want to continue? [Y/n]

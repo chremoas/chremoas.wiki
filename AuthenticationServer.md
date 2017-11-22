@@ -1,0 +1,3 @@
+# The Role gatekeeper
+
+This is a small service that is the gatekeeper to membership public information and a tiny bit slightly private (if someone authorizes it).  It's sole purpose is to keep the gates for all other services you choose to run in this services ecosystem (or even your own custom ones) so that they're readily available to any other service that needs to know what your members can see and do.
