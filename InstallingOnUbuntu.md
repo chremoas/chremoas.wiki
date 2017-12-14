@@ -12,19 +12,19 @@ export GOPATH=/root/go
 
 mkdir go
 
-go get -t -v github.com/abaeve/auth-srv
+go get -t -v github.com/chremoas/auth-srv
 
 see auth-srv.install
 
-go get -t -v github.com/abaeve/auth-web
+go get -t -v github.com/chremoas/auth-web
 
 see auth-web.install
 
-go get -t -v github.com/abaeve/auth-bot
+go get -t -v github.com/chremoas/auth-bot
 
 see auth-bot.install
 
-go get -t -v github.com/abaeve/chremoas
+go get -t -v github.com/chremoas/chremoas
 
 see chremoas.install
 
